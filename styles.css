@@ -1082,3 +1082,142 @@ h1 {
   transform: translateY(-4px);
 }
 
+
+/* VTC PARTNERS SECTION */
+
+.partners-section {
+  padding: 100px 8%;
+  background: #080f1d;
+  text-align: center;
+}
+
+.section-heading {
+  max-width: 700px;
+  margin: 0 auto 55px;
+}
+
+.section-tag {
+  color: #4d91ff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.section-heading h2 {
+  color: #ffffff;
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.section-heading p {
+  color: #aab8cc;
+  line-height: 1.7;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.partner-card {
+  background: #101d31;
+  border: 1px solid rgba(100, 150, 220, 0.15);
+  border-radius: 12px;
+  padding: 35px 25px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.partner-card:hover {
+  transform: translateY(-6px);
+  border-color: #367ff0;
+}
+
+.partner-logo {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #172944;
+  border-radius: 8px;
+  color: #8faedc;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.partner-card h3 {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.partner-card p {
+  color: #aab8cc;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 70px;
+}
+
+.partner-card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #65a1ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.partner-card a:hover {
+  color: #ffffff;
+}
+
+.partner-cta {
+  margin: 65px auto 0;
+}
+
+.partner-cta h3 {
+  color: #ffffff;
+  font-size: 24px;
+}
+
+.partner-cta p {
+  color: #aab8cc;
+  margin: 12px 0 25px;
+}
+
+.partner-button {
+  display: inline-block;
+  padding: 13px 28px;
+  background: #2468d8;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.partner-button:hover {
+  background: #4086f5;
+}
+
+@media (max-width: 850px) {
+  .partners-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .partners-section {
+    padding: 70px 6%;
+  }
+
+  .partners-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+}
