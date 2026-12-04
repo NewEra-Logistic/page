@@ -346,6 +346,32 @@ h1 {
 .intro-text strong {
   color: #12233c;
 }
+.management-button {
+  min-height: 56px;
+  padding: 0 24px;
+  gap: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+  background: linear-gradient(115deg, #124dcc, #287cff);
+  box-shadow: 0 10px 26px rgba(20, 93, 255, 0.24);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+.management-button:hover {
+  box-shadow: 0 14px 32px rgba(20, 93, 255, 0.34);
+}
+.management-button span {
+  font-size: 20px;
+  transition: transform 0.2s;
+}
+.management-button:hover span {
+  transform: translateX(4px);
+}
+.management-button:focus-visible {
+  outline: 3px solid #071326;
+  outline-offset: 4px;
+}
 .values {
   background: linear-gradient(140deg, #071226, #091a34);
 }
