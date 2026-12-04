@@ -8,6 +8,7 @@
   <title>Privacy Policy | New Era Logistics</title>
   <link rel="icon" href="assets/nel-logo.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <style>
     .legal-page {
       max-width: 1000px;
@@ -52,16 +53,20 @@
 <body>
 
 <header class="topbar">
-  <a class="brand" href="index.html">
+  <a class="brand" href="index.html#home" aria-label="New Era Logistics home">
     <img src="assets/nel-logo.png" alt="New Era Logistics logo">
     <span>NEW ERA <b>LOGISTICS</b></span>
   </a>
-
-  <nav class="nav">
-    <a href="index.html">Home</a>
+  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">☰</button>
+  <nav class="nav" id="main-navigation" aria-label="Main navigation">
+    <a href="index.html#home">Home</a>
     <a href="index.html#about">About</a>
+    <a href="management.html">Management</a>
+    <a href="gallery.html">Gallery</a>
     <a href="index.html#community">Community</a>
-    <a href="index.html#join">Join us</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html" aria-current="page">Privacy</a>
+    <a class="nav-cta" href="index.html#join">Join the VTC <span>↗</span></a>
   </nav>
 </header>
 
@@ -297,26 +302,32 @@
 </main>
 
 <footer class="footer">
-  <a class="footer-brand" href="index.html">
-    <img src="assets/nel-logo.png" alt="">
-    <span>NEW ERA <b>LOGISTICS</b></span>
-  </a>
-  <p>Where Every Mile Counts.</p>
-
+  <div class="footer-main">
+    <div class="footer-about">
+      <a class="footer-brand" href="index.html#home">
+        <img src="assets/nel-logo.png" alt="">
+        <span>NEW ERA <b>LOGISTICS</b></span>
+      </a>
+      <p>A Virtual Trucking Company bringing drivers together through Euro Truck Simulator 2 and American Truck Simulator. Where every mile counts.</p>
+    </div>
+    <div class="footer-socials" aria-label="Social media">
+      <a href="https://www.facebook.com/profile.php?id=61555921051745" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+      <a href="https://www.youtube.com/@NewEraLogisticsvtc" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+      <a href="https://discord.gg/WFWAKp66eU" target="_blank" rel="noopener noreferrer" aria-label="Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a>
+      <a href="https://www.tiktok.com/@wissy007" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+    </div>
+  </div>
   <div class="footer-bottom">
     <span>© <span id="year"></span> New Era Logistics VTC</span>
-    <span>
-      <a href="terms.html">TERMS & CONDITIONS</a> |
-      <a href="privacy.html">PRIVACY POLICY</a>
-    </span>
-    <a href="index.html">BACK TO HOME ↑</a>
+    <div class="footer-links">
+      <a href="terms.html">Terms & Conditions</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <a href="index.html#home">Back to top ↑</a>
   </div>
 </footer>
 
-<script>
-  document.getElementById('year').textContent =
-    new Date().getFullYear();
-</script>
+<script src="script.js"></script>
 
 </body>
 </html>
