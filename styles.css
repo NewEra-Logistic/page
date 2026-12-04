@@ -72,6 +72,12 @@ a {
   font-weight: 700;
   letter-spacing: 0.7px;
   text-transform: uppercase;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(7, 18, 38, 0.96);
+  backdrop-filter: blur(10px);
 }
 .nav a:not(.nav-cta) {
   color: #c1cadd;
