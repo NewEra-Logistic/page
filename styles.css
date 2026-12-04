@@ -1140,17 +1140,19 @@ h1 {
 
 .partners-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  max-width: 1100px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1000px;
   margin: auto;
 }
 
 .partner-card {
+  display: flex;
+  flex-direction: column;
   background: #101d31;
   border: 1px solid rgba(100, 150, 220, 0.15);
-  border-radius: 12px;
-  padding: 35px 25px;
+  border-radius: 16px;
+  padding: 24px;
   transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
@@ -1160,16 +1162,15 @@ h1 {
 }
 
 .partner-logo {
-  height: 100px;
+  height: 148px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #172944;
-  border-radius: 8px;
-  color: #8faedc;
-  font-size: 13px;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
+  background: linear-gradient(145deg, #f8faff, #e5edf8);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 12px;
+  margin-bottom: 22px;
+  overflow: hidden;
 }
 
 .partner-card h3 {
@@ -1182,7 +1183,7 @@ h1 {
   color: #aab8cc;
   font-size: 14px;
   line-height: 1.7;
-  min-height: 70px;
+  flex: 1;
 }
 
 .partner-card a {
@@ -1248,7 +1249,13 @@ h1 {
 
 
 .partner-logo img {
-  max-width: 100%;
-  max-height: 85px;
+  width: 116px;
+  height: 116px;
   object-fit: contain;
+  filter: drop-shadow(0 5px 10px rgba(8, 15, 29, 0.14));
+  transition: transform 0.3s ease;
+}
+
+.partner-card:hover .partner-logo img {
+  transform: scale(1.05);
 }
