@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050b18">
+  <meta name="description" content="View upcoming convoys and events hosted by New Era Logistics.">
+  <title>Events | New Era Logistics</title>
+  <link rel="icon" type="image/png" href="assets/nel-logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <style>
+    .events-hero {
+      min-height: 340px;
+      padding: 72px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background:
+        linear-gradient(100deg, rgba(5,11,24,.92), rgba(7,28,62,.82)),
+        url("assets/gallery/convoy-3.jpg") center 55% / cover;
+    }
+    .events-hero h1 {
+      margin: 16px 0;
+      font-size: clamp(44px, 7vw, 72px);
+    }
+    .events-hero h1 span { color: #72a5ff; }
+    .events-hero p {
+      max-width: 620px;
+      color: #c1cde0;
+      line-height: 1.8;
+    }
+    .events-section {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 75px 22px;
+    }
+    .events-toolbar { margin-bottom: 28px; }
+    .events-toolbar h2 {
+      margin: 8px 0 0;
+      font-size: 42px;
+    }
+    .event-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .event-card {
+      overflow: hidden;
+      border: 1px solid rgba(114,165,255,.18);
+      border-radius: 12px;
+      background: linear-gradient(145deg, #101f38, #091426);
+    }
+    .event-poster {
+      aspect-ratio: 16 / 9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(114,165,255,.18);
+      background:
+        radial-gradient(circle at 50% 100%, rgba(36,104,201,.28), transparent 55%),
+        linear-gradient(135deg, #0d1a30, #10264a);
+    }
+    .event-poster img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .event-poster-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: #72a5ff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-align: center;
+    }
+    .event-poster-placeholder i {
+      font-size: 30px;
+      opacity: .8;
+    }
+    .event-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 24px;
+    }
+    .event-status {
+      margin-bottom: 14px;
+      color: #72d99a;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    .event-content h3 {
+      margin: 0 0 8px;
+      font-family: var(--display);
+      font-size: 25px;
+      text-transform: uppercase;
+    }
+    .event-content p {
+      margin: 0 0 18px;
+      color: #aabbd2;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+    .event-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: auto;
+      color: #c7d4e7;
+      font-size: 11px;
+    }
+    .event-meta i { color: #72a5ff; margin-right: 5px; }
+    .events-cta {
+      margin-top: 55px;
+      padding: 44px 30px;
+      text-align: center;
+      border: 1px solid rgba(114,165,255,.18);
+      border-radius: 12px;
+      background:
+        radial-gradient(circle at 50% 100%, rgba(36,104,201,.24), transparent 50%),
+        #091426;
+    }
+    .events-cta h2 {
+      margin-bottom: 12px;
+      font-size: 38px;
+    }
+    .events-cta p {
+      margin: 0 auto 22px;
+      max-width: 590px;
+      color: #aabbd2;
+    }
+    @media (max-width: 900px) {
+      .event-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .events-section { padding: 55px 16px; }
+      .events-toolbar h2 { font-size: 34px; }
+      .event-content { padding: 20px 17px; }
+      .event-content h3 { font-size: 21px; }
+      .events-cta h2 { font-size: 32px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html#home" aria-label="New Era Logistics home">
+      <img src="assets/nel-logo.png" alt="New Era Logistics logo">
+      <span>NEW ERA <b>LOGISTICS</b></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">☰</button>
+    <nav class="nav" id="main-navigation" aria-label="Main navigation">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html" aria-current="page">Events</a>
+      <a class="nav-cta" href="index.html#join">Join the VTC <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="events-hero">
+      <div class="section-kicker">THE NEL CALENDAR</div>
+      <h1>CONVOYS & <span>EVENTS</span></h1>
+      <p>Find the next convoy, meet fellow drivers and join the moments that bring the New Era Logistics community together.</p>
+    </section>
+
+    <section class="events-section">
+      <div class="events-toolbar">
+        <div>
+          <div class="section-kicker">ROAD TOGETHER</div>
+          <h2>Upcoming Events</h2>
+        </div>
+      </div>
+
+      <div class="event-grid" id="event-grid">
+        <article class="event-card">
+          <div class="event-poster" aria-label="Event poster placeholder">
+            <img src="assets/convoy/jan2027.png" alt="New Year convoy event poster">
+          </div>
+          <div class="event-content">
+            <div class="event-status">Upcoming</div>
+            <h3>Happy New Year with New Era Logistics</h3>
+            <div class="event-meta">
+              <span><i class="fa-regular fa-calendar"></i>Sun, 24 Jan 2027</span>
+              <a href="https://truckersmp.com/events/39047" target="_blank" rel="noopener noreferrer"><u><i class="fa-solid fa-location-dot"></i>Event Link</u></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-poster" aria-label="Event poster placeholder">
+            <img src="assets/convoy/feb2027.png" alt="New Year convoy event poster">
+          </div>
+          <div class="event-content">
+            <div class="event-status">Upcoming</div>
+            <h3>New Era Logistics Public Convoy # 24</h3>
+            <div class="event-meta">
+              <span><i class="fa-regular fa-calendar"></i>Fri, 19 Feb 2027</span>
+              <a href="https://truckersmp.com/events/39056" target="_blank" rel="noopener noreferrer"><u><i class="fa-solid fa-location-dot"></i>Event Link</u></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-poster" aria-label="Event poster placeholder">
+            <img src="assets/convoy/mar2027.png" alt="New Year convoy event poster">
+          </div>
+          <div class="event-content">
+            <div class="event-status">Upcoming</div>
+            <h3>New Era Logistics Public Convoy # 25</h3>
+            <div class="event-meta">
+              <span><i class="fa-regular fa-calendar"></i>Sun, 14 Mar 2027</span>
+              <a href="https://truckersmp.com/events/39083" target="_blank" rel="noopener noreferrer"><u><i class="fa-solid fa-location-dot"></i>Event Link</u></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-poster" aria-label="Event poster placeholder">
+            <img src="assets/convoy/apr2027.png" alt="New Year convoy event poster">
+          </div>
+          <div class="event-content">
+            <div class="event-status">Upcoming</div>
+            <h3>New Era Logistics Public Convoy # 26</h3>
+            <div class="event-meta">
+              <span><i class="fa-regular fa-calendar"></i>Sun, 25 Apr 2027</span>
+              <a href="https://truckersmp.com/events/39147" target="_blank" rel="noopener noreferrer"><u><i class="fa-solid fa-location-dot"></i>Event Link</u></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="events-cta">
+        <div class="section-kicker">DON'T MISS THE NEXT DEPARTURE</div>
+        <h2>Get the latest event details</h2>
+        <p>Convoy dates, meeting points and registration links are shared with the community on Discord.</p>
+        <a class="button button-primary" href="https://discord.gg/WFWAKp66eU" target="_blank" rel="noopener noreferrer">View on Discord <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-about">
+        <a class="footer-brand" href="index.html#home">
+          <img src="assets/nel-logo.png" alt="">
+          <span>NEW ERA <b>LOGISTICS</b></span>
+        </a>
+        <p>A Virtual Trucking Company bringing drivers together through Euro Truck Simulator 2 and American Truck Simulator. Where every mile counts.</p>
+      </div>
+      <div class="footer-socials" aria-label="Social media">
+        <a href="https://www.facebook.com/profile.php?id=61555921051745" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.youtube.com/@NewEraLogisticsvtc" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://discord.gg/WFWAKp66eU" target="_blank" rel="noopener noreferrer" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+        <a href="https://www.tiktok.com/@wissy007" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> New Era Logistics VTC</span>
+      <div class="footer-links">
+        <a href="terms.html">Terms & Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <a href="index.html#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
