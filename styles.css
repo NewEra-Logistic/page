@@ -1659,8 +1659,9 @@ body {
   min-height: 660px;
   padding-top: 54px;
   background:
-    radial-gradient(ellipse at 78% 48%, rgba(31, 105, 223, 0.28), transparent 44%),
-    linear-gradient(118deg, #050a16 24%, #07152a 72%, #091b37 100%);
+    linear-gradient(90deg, rgba(5, 10, 22, 0.98) 0%, rgba(5, 10, 22, 0.94) 37%, rgba(5, 10, 22, 0.82) 72%, rgba(5, 10, 22, 0.76) 100%),
+    linear-gradient(0deg, #050a16 0%, rgba(5, 10, 22, 0.16) 38%, rgba(5, 10, 22, 0.22) 100%),
+    url("assets/nel-banner-1.png") center 48% / cover no-repeat;
 }
 
 .hero h1 {
@@ -1703,6 +1704,7 @@ body {
   max-width: 520px;
   width: 86%;
   filter: drop-shadow(0 38px 48px rgba(0, 0, 0, 0.5));
+  mix-blend-mode: screen;
 }
 
 .art-ring {
@@ -2175,6 +2177,9 @@ body .events-cta {
   .hero {
     min-height: 0;
     padding-top: 58px;
+    background-color: #050a16;
+    background-position: 0 0, 0 0, center 210px;
+    background-size: auto, auto, 100% auto;
   }
 
   .hero h1 {
